@@ -9,17 +9,27 @@
         h1 { color: #333; }
         h2 { color: #555; margin-top: 30px; }
         p { margin-bottom: 15px; }
-    </style>
+      .revision { margin: 18px 0; padding: 14px 16px; border-left: 4px solid #27669b; background: #f0f6fc; color: #18364d; font-size: 1rem; line-height: 1.65; overflow-wrap: anywhere; }
+    .revision p { margin: 0; }
+    .revision p + p { margin-top: 8px; }
+    .revision a { color: #144d80; text-decoration: underline; }
+  </style>
 </head>
 <body>
-    <h1>개인정보처리방침</h1>
-    
+    <h1>내가 쓰려고 만든 퀴즈 앱 개인정보처리방침</h1>
+    <aside class="revision" aria-label="개정 안내">
+      <p><strong>2026년 12월 31일 공지 · 게시 시점부터 시행</strong></p>
+      <p>로그인·알림·광고·구매에 쓰는 정보와 회원 탈퇴 시 과거 순위표 및 결제 기록의 처리 방법을 안내합니다.</p>
+      <p><a href="previous-2026-12-31.html">개정 전 방침 보기</a> · <a href="#delete-account">계정 삭제 안내</a></p>
+    </aside>
+
     <h2>1. 개인정보의 처리목적</h2>
     <p>내가 쓰려고 만든 퀴즈 앱은 다음의 목적을 위하여 개인정보를 처리합니다:</p>
     <ul>
         <li>서비스 제공 및 향상</li>
         <li>이용자 식별 및 인증</li>
-        <li>학습 기록 저장 및 관리</li>
+        <li>학습 기록 저장 및 관리, 순위표 표시</li>
+        <li>알림 전송, 광고 제공, 구매 확인 및 환불 처리</li>
     </ul>
 
     <h2>2. 처리하는 개인정보의 항목</h2>
@@ -28,6 +38,7 @@
         <li>구글 로그인: 계정 식별자, 이름, 이메일 주소, 프로필 이미지 URL</li>
         <li>알림 전송과 광고 제공: 푸시 알림 등록 토큰, 광고 식별자와 광고 이용 정보</li>
         <li>구매 검증과 환불 처리: 상품, 거래 식별 정보, 구매 토큰, 결제 상태</li>
+        <li>이용 기록에는 학습·오답 기록과 포인트, 배지, 별명 및 순위가 포함됩니다.</li>
         <li>자동 수집: 기기 정보, 앱 사용 기록</li>
     </ul>
 
@@ -49,16 +60,16 @@
 
     <h2>7. 연락처</h2>
     <p>개인정보보호 관련 문의: <a href="mailto:nukabyte@gmail.com">nukabyte@gmail.com</a></p>
-    
-    <h2>8. 계정 및 데이터 삭제 요청</h2>
-    <p>앱 이용이 어려운 경우 아래 이메일로 삭제를 요청할 수 있습니다.</p>
+
+    <h2 id="delete-account">8. 계정 및 데이터 삭제 요청</h2>
+    <p>마이페이지에서 <strong>회원 탈퇴</strong>를 선택하고 확인하세요. 삭제한 학습 기록과 포인트는 복구할 수 없습니다. 앱을 사용할 수 없으면 아래 이메일로 퀴즈 앱의 계정 및 데이터 삭제를 요청하세요. 비밀번호, 인증번호, 구매 토큰은 보내지 마세요.</p>
     <ul>
-        <li>요청 이메일: nukabyte@gmail.com</li>
-        <li>삭제되는 데이터: 계정 정보, 이름, 이메일, 프로필 이미지 URL, 학습 기록, 오답 기록, 포인트, 경험치, 배지, 랭킹 데이터, 푸시 알림 토큰</li>
-        <li>앱 서버의 계정별 결제 로그도 삭제하며, 과거 순위표에서는 계정 식별자와 별명을 대체하고 사진을 지웁니다. 스토어의 구매·환불 기록은 해당 스토어에서 별도로 관리합니다.</li>
+        <li>요청 이메일: <a href="mailto:nukabyte@gmail.com">nukabyte@gmail.com</a></li>
+        <li>삭제되는 데이터: 계정 정보, 이름, 이메일, 프로필 이미지 URL, 학습 기록, 오답 기록, 포인트, 경험치, 배지, 푸시 알림 토큰</li>
+        <li>앱 서버의 계정별 결제 로그도 삭제하며, 과거 순위표의 순위와 점수는 남지만 계정 식별자와 별명을 탈퇴 표시로 바꾸고 사진을 지웁니다. 스토어의 구매·환불 기록은 해당 스토어에서 별도로 관리합니다.</li>
     </ul>
 
-    <p><strong>시행일자: 2026년 7월 22일</strong></p>
+
 </body>
 
 </html>
