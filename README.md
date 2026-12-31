@@ -10,6 +10,7 @@
 | [두뇌 놀이터](https://brokenmental.github.io/privacy-policy/brain-playground/) | 기기 기록과 Google Play Games 데이터는 따로 관리 | [HTML](brain-playground/index.html) |
 | [배워언어](https://brokenmental.github.io/privacy-policy/learn-lang/) | 서버 백업만 삭제하거나 본인 확인 후 앱 계정까지 삭제 | [HTML](learn-lang/index.html) |
 | [시프띵](https://brokenmental.github.io/privacy-policy/shifthing/) | 계정 삭제 신청 후 3일 안에 취소 가능 | [HTML](shifthing/index.html) |
+| [AI Meter Widget](https://brokenmental.github.io/privacy-policy/ai-meter/) | Windows에서 사용량 조회와 작업 알림을 따로 해제하고 PC에 남은 기록 삭제 | [HTML](ai-meter/index.html) |
 
 Google 로그인 비밀번호는 Google 계정에서 변경합니다. 앱 삭제나 로그아웃만으로 클라우드 기록이 삭제되지 않을 수 있습니다. 삭제 기능을 사용할 수 없으면 해당 앱의 방침에 있는 문의처로 연락하세요. 비밀번호, 인증번호, 구매 토큰이나 일기 원문은 보내지 마세요.
 
