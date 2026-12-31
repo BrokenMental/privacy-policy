@@ -38,4 +38,4 @@
 
 ## AI Meter Widget
 
-- [x] 2026-12-31 [Windows v1.5.2 개인정보처리방침 작성과 로컬 화면 검증](todo_logs/todo_log_2026-12-31.md#ai-meter-widget-개인정보처리방침-작성) · [HTML](ai-meter/index.html) · 원격 미게시
+- [x] 2026-12-31 [Windows v1.5.2 개인정보처리방침 작성과 로컬 화면 검증](todo_logs/todo_log_2026-12-31.md#ai-meter-widget-개인정보처리방침-작성) · [HTML](ai-meter/index.html) · [게시 및 공개 주소 확인](todo_logs/todo_log_2026-12-31.md#ai-meter-widget-방침-게시와-공개-주소-검증)
