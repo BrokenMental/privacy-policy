@@ -8,7 +8,7 @@
 | [일기공부](https://brokenmental.github.io/privacy-policy/diarystudy/) | 설정에서 계정 삭제. 일기 분석 요청은 Gemini로 전송 | [HTML](diarystudy/index.html) |
 | [라펀다스](https://brokenmental.github.io/privacy-policy/lafundas/) | 기기에서 데이터 초기화. 스토어·광고 정보는 별도 관리 | [HTML](lafundas/index.html) |
 | [두뇌 놀이터](https://brokenmental.github.io/privacy-policy/brain-playground/) | 기기 기록과 Google Play Games 데이터는 따로 관리 | [HTML](brain-playground/index.html) |
-| [배워언어](https://brokenmental.github.io/privacy-policy/learn-lang/) | 서버 백업만 삭제하거나 앱 계정까지 삭제 가능 | [HTML](learn-lang/index.html) |
+| [배워언어](https://brokenmental.github.io/privacy-policy/learn-lang/) | 백업과 계정의 삭제 범위, 계정 삭제 중 다른 기기의 재업로드 제한 | [HTML](learn-lang/index.html) |
 | [시프띵](https://brokenmental.github.io/privacy-policy/shifthing/) | 계정 삭제 신청 후 3일 안에 취소 가능 | [HTML](shifthing/index.html) |
 
 Google 로그인 비밀번호는 Google 계정에서 변경합니다. 앱 삭제나 로그아웃만으로 클라우드 기록이 삭제되지 않을 수 있습니다. 삭제 기능을 사용할 수 없으면 해당 앱의 방침에 있는 문의처로 연락하세요. 비밀번호, 인증번호, 구매 토큰이나 일기 원문은 보내지 마세요.
